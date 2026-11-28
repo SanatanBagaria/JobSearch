@@ -1,0 +1,60 @@
+[
+  {
+    "id": "usr_710d2584",
+    "name": "Sanatan",
+    "email": "sanatan@example.com",
+    "password_hash": "$2b$12$loHfXgo4BihmIZpEfJv.9OAQmPlUO3CH8LShyHFS.TweKEPdn1vj2",
+    "authMethod": "JWT Bearer (HS256 + bcrypt)",
+    "location": "India",
+    "created_at": "2026-10-16T13:04:48.208916",
+    "_id": "e00f7940-b542-410d-bd67-9a3474b6e808"
+  },
+  {
+    "id": "usr_579405bdd6",
+    "name": "demo",
+    "email": "demo@demo.com",
+    "password_hash": "$2b$12$vEzAuwffuYpeyRP1WOYxb.TKXm1LkxDf9K0twy/9zYivPLjJEWHHu",
+    "role": "Software Engineer",
+    "yoe": 3.0,
+    "education": "",
+    "location": "Bengaluru, IN",
+    "target_lpa": "24 - 40 LPA",
+    "notice_days": 30,
+    "skills": [],
+    "auth_method": "JWT Bearer (HS256 + bcrypt)",
+    "created_at": "2026-10-16T13:53:40.712660",
+    "_id": "94f95653-3acc-49fc-a360-3ce8e61470b0"
+  },
+  {
+    "id": "usr_8863040485",
+    "name": "Test Engineer",
+    "email": "test@example.com",
+    "password_hash": "$2b$12$TJ0nEHcFurRfXMfyD87/SeDLr/iX2wlqpCt3JuAMoqLKEKWKZcTPe",
+    "role": "Software Engineer",
+    "yoe": 3.0,
+    "education": "",
+    "location": "Bengaluru, IN",
+    "target_lpa": "24 - 40 LPA",
+    "notice_days": 30,
+    "skills": [],
+    "auth_method": "JWT Bearer (HS256 + bcrypt)",
+    "created_at": "2026-10-16T13:53:58.439653",
+    "_id": "7e2e1eb4-c6e1-4e45-b909-0ab6a85b54c8"
+  },
+  {
+    "id": "usr_goog_101431615836906459826",
+    "name": "SANATAN BAGARIA",
+    "email": "bagariasanatan@gmail.com",
+    "google_id": "101431615836906459826",
+    "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLZADZfdJhBaywVSbsSVYZ9_jKb7negeE02hVcCzDetibNNykk=s96-c",
+    "auth_method": "Google OAuth 2.0",
+    "role": "Software Engineer",
+    "yoe": 3.0,
+    "location": "Bengaluru, IN",
+    "target_lpa": "24 - 40 LPA",
+    "notice_days": 30,
+    "skills": [],
+    "created_at": "2026-11-28T18:43:34.961318",
+    "_id": "db7ee56f-e297-43ab-9f67-e1f059d5f4a4"
+  }
+]
